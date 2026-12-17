@@ -1,0 +1,6 @@
+{
+  "uuid": "shotdriver@local",
+  "name": "Screenshot driver (dev only)",
+  "description": "Turns on unsafe mode so Eval and the Screenshot D-Bus API work in the test container.",
+  "shell-version": ["46", "47", "48", "49", "50"]
+}

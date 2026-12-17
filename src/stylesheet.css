@@ -1,0 +1,42 @@
+/* Track and time marker use the text colour. Set -cq-normal-color, -cq-warning-color
+   and -cq-critical-color to change the fill colours. */
+
+/* Top bar: two stacked bars */
+.cq-panel-bars {
+  width: 44px;
+  height: 18px;
+  -cq-warning-color: #f8e45c;
+  -cq-critical-color: #ff7b63;
+}
+
+.cq-panel-label {
+  font-weight: bold;
+  font-feature-settings: "tnum";
+}
+
+/* Popup */
+.cq-row {
+  min-width: 300px;
+  padding: 8px 12px;
+  spacing: 6px;
+}
+
+.cq-message {
+  max-width: 300px;
+}
+
+.cq-value {
+  font-weight: bold;
+  font-feature-settings: "tnum";
+}
+
+.cq-dim {
+  font-size: 90%;
+}
+
+.cq-menu-bar {
+  height: 14px;
+  -cq-normal-color: -st-accent-color; /* GNOME 47+; older versions use the text colour */
+  -cq-warning-color: #f5c211;
+  -cq-critical-color: #ff7b63;
+}

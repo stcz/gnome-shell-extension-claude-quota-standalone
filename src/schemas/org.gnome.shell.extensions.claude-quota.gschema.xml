@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<schemalist>
+  <schema id="org.gnome.shell.extensions.claude-quota" path="/org/gnome/shell/extensions/claude-quota/">
+    <key name="refresh-interval" type="i">
+      <range min="1" max="60"/>
+      <default>5</default>
+      <summary>Minutes between quota updates</summary>
+    </key>
+    <key name="show-percentage" type="b">
+      <default>false</default>
+      <summary>Show the remaining session quota as text next to the bars</summary>
+    </key>
+    <key name="warning-threshold" type="i">
+      <range min="1" max="100"/>
+      <default>80</default>
+      <summary>Percent used from which a bar turns yellow</summary>
+    </key>
+    <key name="critical-threshold" type="i">
+      <range min="1" max="100"/>
+      <default>90</default>
+      <summary>Percent used from which a bar turns red</summary>
+    </key>
+  </schema>
+</schemalist>

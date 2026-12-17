@@ -25,7 +25,7 @@ You don't need Claude Code on your system. The extension installs the official C
 
 ## Requirements
 
-- GNOME Shell 46 to 50, for example Ubuntu 24.04 LTS to 26.04 LTS or Fedora 40 to 44 (tested on 46 and 50).
+- GNOME Shell 46 to 51, for example Ubuntu 24.04 LTS to 26.10 or Fedora 40 to 45 (tested on 46, 50 and 51).
 - `bubblewrap`, and `curl` or `wget`. On Ubuntu: `sudo apt install bubblewrap curl`
 - A Claude subscription with usage limits, such as Pro or Max.
 - About 300 MB of disk space for Claude Code.

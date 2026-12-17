@@ -2,7 +2,7 @@
   "uuid": "claude-quota@stcz.github.io",
   "name": "Claude Quota",
   "description": "Shows your Claude subscription quota in the top bar: the current session and the weekly limit as two stacked bars, each with a marker for how much of its time window has passed. The quota is read with the official Claude Code, which runs isolated in a bubblewrap sandbox.",
-  "shell-version": ["46", "47", "48", "49", "50"],
+  "shell-version": ["46", "47", "48", "49", "50", "51"],
   "settings-schema": "org.gnome.shell.extensions.claude-quota",
   "url": "https://github.com/stcz/gnome-shell-extension-claude-quota-standalone",
   "version-name": "1.0"
